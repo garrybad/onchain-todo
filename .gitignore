@@ -1,0 +1,41 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-debug.log
+
+# Hardhat / Solidity build artifacts
+chain/artifacts/
+chain/cache/
+chain/typechain/
+chain/typechain-types/
+
+# Next.js build output
+web/.next/
+web/out/
+
+# Environment variables
+*.env
+*.env.local
+*.env.*.local
+
+# Logs
+logs
+*.log
+*.log.*
+logs/
+pids/
+*.pid
+*.seed
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
